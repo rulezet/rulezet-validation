@@ -93,7 +93,7 @@ directory; `mirror status` reports whether it reached the process.
 
 What counts as known-clean: the bundled uClibc ARM probes, plus
 `baseline_dirs`, minus the exclusions. After a one-time sync the default
-directory holds about 10,200 pinned ELF and PE files across x86, x86-64, ARM,
+directory holds about 10,170 pinned ELF and PE files across x86, x86-64, ARM,
 AArch64, MIPS, PowerPC, s390x and RISC-V; it does not depend on this machine's
 `/usr/bin`. A first sync downloads about 6 GB and needs about 13 GB free,
 because the downloaded packages stay in `data/` caches for later syncs.
@@ -131,13 +131,15 @@ different size and update the lock:
 PYTHONPATH=src python3 -m rulezet_validation.baseline_curate --count 2000
 ```
 
-Three more locks bring the default corpus to about 10,200 files:
+Three more locks bring the default corpus to about 10,170 files:
 
 | lock | files | what |
 |---|---|---|
-| `baseline/ports.json` | 3,000 | Debian `main` ELF for arm64, armhf, armel, mipsel, mips64el, ppc64el, s390x, i386 (bookworm) and riscv64 (trixie), equal share each, from a fixed snapshot.debian.org timestamp |
-| `baseline/openwrt.json` | 1,000 | OpenWrt 23.05.5 `base` and `packages` feeds for eight 32-bit ARM CPU targets (ARMv5 to Cortex-A15). ARM encoding and musl libc, closer to embedded malware builds than Debian armhf (Thumb-2) |
-| `baseline/assemblage.json` | 4,200 | [Assemblage](https://assemblage-dataset.net/): 2,500 MSVC Windows PE, 1,500 gcc/clang C/C++ Linux ELF, 200 Rust Linux ELF (llvm, gcc, cranelift). Permissive licenses only, at most 3 files per repository |
+| `baseline/ports.json` | ~3,000 | Debian `main` ELF for arm64, armhf, armel, mipsel, mips64el, ppc64el, s390x, i386 (bookworm) and riscv64 (trixie), near-equal share each, from a fixed snapshot.debian.org timestamp |
+| `baseline/openwrt.json` | ~1,000 | OpenWrt 23.05.5 `base` and `packages` feeds for eight 32-bit ARM CPU targets (ARMv5 to Cortex-A15). ARM encoding and musl libc, closer to embedded malware builds than Debian armhf (Thumb-2) |
+| `baseline/assemblage.json` | ~4,200 | [Assemblage](https://assemblage-dataset.net/): MSVC Windows PE, gcc/clang C/C++ Linux ELF, Rust Linux ELF (llvm, gcc, cranelift). Permissive licenses only, at most 3 files per repository |
+
+Binaries whose name or purpose is offensive by design (`injector`, `keylogger`, `Payload`, `Cobalt*`, `trojan`, `crackPowerShell`, …) are not a useful clean baseline — they are the population these rules are written for, so a rule that detects them is working rather than failing. They are excluded from the locks and kept in a `excluded` side-car block in each lock file, with their SHA-256, the reason, and the date, so the exclusion itself is reviewable.
 
 Sync downloads each ports package from `deb.debian.org` first and falls back
 to the pinned snapshot.debian.org URL only when the live mirror has dropped

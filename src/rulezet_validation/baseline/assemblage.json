@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 4200,
+  "count": 4168,
   "selection": "2500 Windows PE (MSVC), 1500 Linux ELF (gcc/clang C/C++), 200 Linux ELF (Rust: llvm/gcc/cranelift); permissive licenses only; at most 3 files per repository; files <= 20000000 bytes; PE and C/C++ ELF are archive prefixes, not uniform samples",
   "pe": {
     "url": "https://huggingface.co/datasets/changliu8541/Assemblage_PE/resolve/19a8f947f5a04d03edea78e61790226b55f92ac2/binaries.tar.xz",
@@ -2996,30 +2996,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/83/90/65/Injector.exe",
-      "output": "pe/b364341371455e66-Injector.exe",
-      "sha256": "b364341371455e6608d86c571a3723d72f00413e114873a2775de70cd91fdecb",
-      "size": 226304,
-      "license": "mit",
-      "repo_url": "https://github.com/nyfrk/Settlers4-UnlimitedSelectionMod",
-      "commit": "1f7a8b9d73176a0493cf333bfb3441f8ce9a162b",
-      "toolset": "v142",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/83/90/52/hooktest.exe",
-      "output": "pe/db3361da8bf74736-hooktest.exe",
-      "sha256": "db3361da8bf7473617a79f4669ac05a9834c68628f1743b1dea5295c3a4cec2e",
-      "size": 12800,
-      "license": "mit",
-      "repo_url": "https://github.com/saberhawk/hooksupport",
-      "commit": "5f88c4a6363bc130d3279d80adae5b16ea82bde2",
-      "toolset": "v142",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/83/04/34/ROMulus.exe",
       "output": "pe/e31f897d5c62b3b7-ROMulus.exe",
       "sha256": "e31f897d5c62b3b7f53b89030a91a4544a89bd7d2b883c5b01ed9368d1a6d2b2",
@@ -3500,18 +3476,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/83/32/57/keylogger.exe",
-      "output": "pe/2016612a5f13f7d1-keylogger.exe",
-      "sha256": "2016612a5f13f7d176604852c01cea65d0aac8a3bf4ba833b2a24bd1d5c8d14d",
-      "size": 156160,
-      "license": "mit",
-      "repo_url": "https://github.com/anton-ptashnik/keylogger_win32",
-      "commit": "ad8425dbd21e845e15c205d273a0cf60573ce272",
-      "toolset": "v140",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/83/73/34/Hello_world.exe",
       "output": "pe/f024c497a61b90fd-Hello_world.exe",
       "sha256": "f024c497a61b90fde6345f828ffe38415f1c3b467eb93bca7e8027a7a5dbce76",
@@ -3545,18 +3509,6 @@
       "commit": "5050b09825d4c468169c3ddc7a09817c3ea718de",
       "toolset": "v141",
       "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/83/73/01/crackPowerShell.exe",
-      "output": "pe/a1fe9b401c4c9d89-crackPowerShell.exe",
-      "sha256": "a1fe9b401c4c9d890ba573c9b626c506b0b41afcd026db0fe6fec26af2241070",
-      "size": 30208,
-      "license": "apache-2.0",
-      "repo_url": "https://github.com/yukar1z0e/CrackPowerShell",
-      "commit": "48711e48e6fba6b3833a4073156ebd31ed4ed27c",
-      "toolset": "v143",
-      "optimization": "O1"
     },
     {
       "source": "assemblage-pe",
@@ -3857,18 +3809,6 @@
       "commit": "376855fd95f3f17f9bd3367a32478a248f60c6a6",
       "toolset": "v140",
       "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/83/78/88/RedHook2.dll",
-      "output": "pe/c8e38da3499c381c-RedHook2.dll",
-      "sha256": "c8e38da3499c381ce2ed3ab9647dd318201c68cf1231c3c3639337462a2c4ccb",
-      "size": 1292288,
-      "license": "mit",
-      "repo_url": "https://github.com/DottieDot/RedHook2",
-      "commit": "b90c00fb1dcbf0dfe92596990238ac5b44b3d336",
-      "toolset": "v143",
-      "optimization": "Od"
     },
     {
       "source": "assemblage-pe",
@@ -5564,18 +5504,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/53/84/59/Payload.exe",
-      "output": "pe/f49765427fff1254-Payload.exe",
-      "sha256": "f49765427fff1254eeed9f969d8d10715b6eb455b04f8c553a83edfe9adadb34",
-      "size": 120832,
-      "license": "bsd-2-clause",
-      "repo_url": "https://github.com/bytecode77/remote-assistance-privilege-escalation",
-      "commit": "690b11de9037ec646ae3eedbe3da9c30ce991209",
-      "toolset": "v141",
-      "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/53/84/44/AlphaCF_ToolSets.exe",
       "output": "pe/9c07c95b1da9122c-AlphaCF_ToolSets.exe",
       "sha256": "9c07c95b1da9122cc4939fbab6af69cfabe2ab46d79f9e321e7c19e806471504",
@@ -6560,18 +6488,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/53/11/33/DllInjector.exe",
-      "output": "pe/9d58da68fcd73432-DllInjector.exe",
-      "sha256": "9d58da68fcd7343265247ce9df3bfff3619ed58d7a299fd1f615f95a1c5531ef",
-      "size": 121344,
-      "license": "mit",
-      "repo_url": "https://github.com/MrXiao7/DllInjector",
-      "commit": "2f4cf9445e51fd75aa088d3ca80c5d77501365cd",
-      "toolset": "v140",
-      "optimization": "Ox"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/53/11/37/FT_Butterfly.exe",
       "output": "pe/c9d95e5bfadd7d73-FT_Butterfly.exe",
       "sha256": "c9d95e5bfadd7d73e483d59f40c7999b41eb21527a4c240d4942ad3503fd5c82",
@@ -7025,18 +6941,6 @@
       "commit": "72073fde20e267209980f8b5a7748de82222ead2",
       "toolset": "v141",
       "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/53/12/41/injector.exe",
-      "output": "pe/d9df7670da8dd8c3-injector.exe",
-      "sha256": "d9df7670da8dd8c35b3315f919214b7fea85e1c9e18885b486912ff089963fe4",
-      "size": 112128,
-      "license": "mit",
-      "repo_url": "https://github.com/sprtlw/CSGOSimple-master",
-      "commit": "77bc60426796321366fafdd4ef93ab44f041f611",
-      "toolset": "v141",
-      "optimization": "Ox"
     },
     {
       "source": "assemblage-pe",
@@ -8456,18 +8360,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/53/35/23/keyloger-in-cpp.exe",
-      "output": "pe/9f3f0a3988a49f0a-keyloger-in-cpp.exe",
-      "sha256": "9f3f0a3988a49f0a2fca3d21d7ad68fda53fecaf7c7061a16d3a00f5d802ebc3",
-      "size": 164864,
-      "license": "mit",
-      "repo_url": "https://github.com/ferivon/keyloger-in-cpp",
-      "commit": "21d224e2f9e236c2efc8789dd7e4ebcdc3d9e7e3",
-      "toolset": "v142",
-      "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/53/59/34/TextOutvsDrawString.exe",
       "output": "pe/9bdc09dbdbe18d62-TextOutvsDrawString.exe",
       "sha256": "9bdc09dbdbe18d621ec33a0b3e3a8af72c47159365e8dcf4f5b33649360d60bd",
@@ -8600,18 +8492,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/53/77/injector.exe",
-      "output": "pe/720fe9ed564e4210-injector.exe",
-      "sha256": "720fe9ed564e42106a2fe63cbb80172ddacfb6857e1bcb04e39bcbc2c88f6e5f",
-      "size": 99328,
-      "license": "mit",
-      "repo_url": "https://github.com/BartoszLitwa/CSGO-Internal",
-      "commit": "5266cafd953fca2873d8fcbf7ada2134c5dbdbed",
-      "toolset": "v140",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/53/77/mos6502.exe",
       "output": "pe/e9212106b78aaa30-mos6502.exe",
       "sha256": "e9212106b78aaa302c7f46628ee0d081fed5c6f74dc17d6be177b87cdc5cc9a5",
@@ -8681,18 +8561,6 @@
       "commit": "e5cb384028a08cfafa86cf7884ba386e152b0aeb",
       "toolset": "v141",
       "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/53/75/15/VAC-Bypass-Injector.exe",
-      "output": "pe/70717ea873411776-VAC-Bypass-Injector.exe",
-      "sha256": "70717ea87341177647fa577489bb34ceb5f33f1dc05cfdef9f2ce145a2dfb560",
-      "size": 133120,
-      "license": "mit",
-      "repo_url": "https://github.com/amizu03/VAC-Bypass-Injector",
-      "commit": "8de7b9619e0a585e8882c582ec1a9a3bcd4757cf",
-      "toolset": "v143",
-      "optimization": "O1"
     },
     {
       "source": "assemblage-pe",
@@ -10772,18 +10640,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/76/62/14/HookLibrary.dll",
-      "output": "pe/833ec74f37895bbe-HookLibrary.dll",
-      "sha256": "833ec74f37895bbec3bf9f97ee189f32d6a0afc4c4a14e8646e3edd454a99f64",
-      "size": 9216,
-      "license": "bsd-3-clause",
-      "repo_url": "https://github.com/jerryryle/CaptainHook",
-      "commit": "1538de3fdc003b713877f2aaa42ff7fa4ac43232",
-      "toolset": "v141",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/76/41/34/GDH.dll",
       "output": "pe/1817f3e8f325ad81-GDH.dll",
       "sha256": "1817f3e8f325ad81fed73723ad72f4a6bd072528b2f6e15f7984c6887e52ac4f",
@@ -12040,18 +11896,6 @@
       "repo_url": "https://github.com/Max72590/Zork",
       "commit": "88324cf2998867aec55c0e220a4dd6dd14cafdd3",
       "toolset": "v141",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/76/24/66/injector.exe",
-      "output": "pe/eef050efff2bf091-injector.exe",
-      "sha256": "eef050efff2bf091b0eb9ca9a11ccda1394688856b32b7260b62a5f63f3e24c4",
-      "size": 17408,
-      "license": "mit",
-      "repo_url": "https://github.com/W1lliam1337/vac3_bypasser",
-      "commit": "dd22a1bac14d27b908e207e3d633a600f96f1fbf",
-      "toolset": "v142",
       "optimization": "O2"
     },
     {
@@ -13844,18 +13688,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/76/36/42/InjectorDll.dll",
-      "output": "pe/d27fd822671c3035-InjectorDll.dll",
-      "sha256": "d27fd822671c30352fab8fec27a608abe4afae62ba3d75b83ed121c105dedd1c",
-      "size": 32768,
-      "license": "mit",
-      "repo_url": "https://github.com/rmccrystal/csgo-cheat",
-      "commit": "27257ae4741d668889d52a93f4eaca9342de0ba3",
-      "toolset": "v140",
-      "optimization": "Ox"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/76/36/glitchmaniaMathEngine.exe",
       "output": "pe/ec631747a37718ad-glitchmaniaMathEngine.exe",
       "sha256": "ec631747a37718ad18ce0269a8e186f90d84f431f8816b86a0ff17e0d50e8760",
@@ -14732,18 +14564,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/76/69/32/InjectDlg.exe",
-      "output": "pe/f8225c34927a3187-InjectDlg.exe",
-      "sha256": "f8225c34927a3187f7e7bcce0cbcef9e18f09986413e5dff6da7e7752c4cd17b",
-      "size": 3563008,
-      "license": "mit",
-      "repo_url": "https://github.com/MethodJiao/InjectDLLTool",
-      "commit": "453ac8b036033af91c9b87eca17bb5197915d13d",
-      "toolset": "v140",
-      "optimization": "O1"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/76/69/01/ProfilingDll_x64.dll",
       "output": "pe/48cc21dc21cd8eeb-ProfilingDll_x64.dll",
       "sha256": "48cc21dc21cd8eeb54c42d9ced076f86569ddd5d0664f8f8407be2277c74495a",
@@ -15377,18 +15197,6 @@
       "commit": "cebd16b925fce6bc8e690bbd6d1f0166f42b8b26",
       "toolset": "v140",
       "optimization": "Ox"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/29/29/71/KeyLogger.dll",
-      "output": "pe/0f7a2331d388435f-KeyLogger.dll",
-      "sha256": "0f7a2331d388435f611e019ca56ab02928fbf574ee8085b4fd5d3bd30769c281",
-      "size": 34816,
-      "license": "mit",
-      "repo_url": "https://github.com/mateuszkadlubowski/keylogger",
-      "commit": "5f8781c527e0dcc8e5f00918cc116fa5d92993c8",
-      "toolset": "v141",
-      "optimization": "Od"
     },
     {
       "source": "assemblage-pe",
@@ -17000,18 +16808,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/29/95/ScreenshotUtility.exe",
-      "output": "pe/4898c5fa83ddf6a9-ScreenshotUtility.exe",
-      "sha256": "4898c5fa83ddf6a97f5764e948bd749c8961a2076beff1a36271f1fdb319866d",
-      "size": 144384,
-      "license": "mit",
-      "repo_url": "https://github.com/rothor/ScreenshotUtility",
-      "commit": "f483ea627d3e6501a2d6ba474dcd48a9ec549fb2",
-      "toolset": "v140",
-      "optimization": "Ox"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/29/95/54/Ch06.exe",
       "output": "pe/5e285102eb51a614-Ch06.exe",
       "sha256": "5e285102eb51a614d2a8319af43fde9e59773f1b2051d8e7bce9ed860f2afab1",
@@ -17972,30 +17768,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/29/21/93/GlobalKeyboardHookWithoutDLL.exe",
-      "output": "pe/d9c0451d1590c0e8-GlobalKeyboardHookWithoutDLL.exe",
-      "sha256": "d9c0451d1590c0e80844ca387db50fe16dc9ae274af4addcb958f6c6fb74bbed",
-      "size": 73728,
-      "license": "mit",
-      "repo_url": "https://github.com/kenjinote/GlobalKeyboardHookWithoutDLL",
-      "commit": "44188c968e48b6471ffa40bf654e5f4cc0301ddf",
-      "toolset": "v141",
-      "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/29/21/17/Hook_external.exe",
-      "output": "pe/a1f3f1c3899fc6ef-Hook_external.exe",
-      "sha256": "a1f3f1c3899fc6ef4f2d20736651d6ac30d3addd48353f393b8ec795a8c6afd9",
-      "size": 73728,
-      "license": "mit",
-      "repo_url": "https://github.com/SrShadowy/HookEx",
-      "commit": "f7814d4744a6c6645d4ce55d589b08f090b9226b",
-      "toolset": "v142",
-      "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/29/21/19/PowerMonitor.exe",
       "output": "pe/317f4b264af7aa05-PowerMonitor.exe",
       "sha256": "317f4b264af7aa05026bed5a33881c0fb722048ee4557f219810925189ee6c90",
@@ -18761,18 +18533,6 @@
       "commit": "911979adebb6998d3571e5947eb4b32a45bb7e20",
       "toolset": "v140",
       "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/29/10/71/Simple-DLL-Injector.exe",
-      "output": "pe/a8fdf393639abdfb-Simple-DLL-Injector.exe",
-      "sha256": "a8fdf393639abdfb2d96b1ee0eb98c99a3e56dce1230f606c28eba0753687c77",
-      "size": 134144,
-      "license": "mit",
-      "repo_url": "https://github.com/vnescape/Simple-DLL-Injector",
-      "commit": "3e2c12542b7e89e59363256b09b27de5971c8ad6",
-      "toolset": "v142",
-      "optimization": "Od"
     },
     {
       "source": "assemblage-pe",
@@ -22364,18 +22124,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/25/90/Injector.exe",
-      "output": "pe/693b2ad5ca480468-Injector.exe",
-      "sha256": "693b2ad5ca4804682086885351e429114cd977d19d0f7d6e6d2850b40f21b86c",
-      "size": 247808,
-      "license": "mit",
-      "repo_url": "https://github.com/YaLTeR/BunnymodXT-Injector",
-      "commit": "a7ce73d902ea5643cf08140e0b6ccee6e53f40f3",
-      "toolset": "v141",
-      "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/25/90/36/dxmedia.dll",
       "output": "pe/3957e82022210676-dxmedia.dll",
       "sha256": "3957e820222106764a6f0ba6c0edbbf1761f5c14db6658cd72e85c34ae45ffe3",
@@ -22421,18 +22169,6 @@
       "commit": "6cae9a03594d4f2878d35f7233f9dec106103978",
       "toolset": "v143",
       "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/25/04/61/DllInjector.exe",
-      "output": "pe/38bb975dbee6e5cc-DllInjector.exe",
-      "sha256": "38bb975dbee6e5cc8d4923ae2573d9e441fe094622d71ee41a5a628edd02d155",
-      "size": 15360,
-      "license": "mit",
-      "repo_url": "https://github.com/furacas/DllInjector",
-      "commit": "72f2ed19c6049dc77df9fde0cae6254eb8773b28",
-      "toolset": "v142",
-      "optimization": "O1"
     },
     {
       "source": "assemblage-pe",
@@ -22493,18 +22229,6 @@
       "commit": "43266a52efcee3bbd686da04c847d61dbc3176b8",
       "toolset": "v141",
       "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/25/89/65/Hook_external.exe",
-      "output": "pe/0e5eee2acbdc5212-Hook_external.exe",
-      "sha256": "0e5eee2acbdc52128d262cf43baae5728e8c1a3084c49c7fe204c8b73de921bd",
-      "size": 41984,
-      "license": "mit",
-      "repo_url": "https://github.com/SrShadowy/HookEx",
-      "commit": "f7814d4744a6c6645d4ce55d589b08f090b9226b",
-      "toolset": "v143",
-      "optimization": "O1"
     },
     {
       "source": "assemblage-pe",
@@ -22952,18 +22676,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/25/73/72/Injector.exe",
-      "output": "pe/3c9b3bb9e755ec73-Injector.exe",
-      "sha256": "3c9b3bb9e755ec73d062e0618ed72f4e36ba156855f3d2f13af8cebce0db6923",
-      "size": 159744,
-      "license": "mit",
-      "repo_url": "https://github.com/CovERUshKA/Injector",
-      "commit": "1760c9f443abc28b81c9f5c4516a8eafbd5e9344",
-      "toolset": "v141",
-      "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/25/73/93/dinput8.dll",
       "output": "pe/520cd12992e756b6-dinput8.dll",
       "sha256": "520cd12992e756b6e0556be9f0dd93d5a8517656c43cd3a50699e90b02aef3a5",
@@ -23141,18 +22853,6 @@
       "commit": "6bd4888096f1614a401f8fb81b802e5714e878e6",
       "toolset": "v141",
       "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/25/59/75/ShellcodeFluctuation.exe",
-      "output": "pe/9c97561f63d26dbf-ShellcodeFluctuation.exe",
-      "sha256": "9c97561f63d26dbfb9502b1ed07c14cfe03dd741017d8e5c871a24c4b22feff6",
-      "size": 162816,
-      "license": "mit",
-      "repo_url": "https://github.com/Lonebear69/https-github.com-tanc7-ShellcodeFluctuation",
-      "commit": "424c6d09608821b761f90d0eb4aaa794f79b480a",
-      "toolset": "v143",
-      "optimization": "Od"
     },
     {
       "source": "assemblage-pe",
@@ -26804,18 +26504,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/56/31/86/InjectDlg.exe",
-      "output": "pe/36cd39e054812027-InjectDlg.exe",
-      "sha256": "36cd39e05481202728571031405f2c655ddbba0d3323fff4e1223edfa516edb0",
-      "size": 10886656,
-      "license": "mit",
-      "repo_url": "https://github.com/MethodJiao/InjectDLLTool",
-      "commit": "453ac8b036033af91c9b87eca17bb5197915d13d",
-      "toolset": "v143",
-      "optimization": "O1"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/56/57/73/RestAPIServer.exe",
       "output": "pe/d097ecd7b149825a-RestAPIServer.exe",
       "sha256": "d097ecd7b149825a407d7946f3dbafe1e636ed46605b80d9047d8eec2bd221b1",
@@ -27776,18 +27464,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/56/98/38/TT-Injector.exe",
-      "output": "pe/b2ae983d9cd445c1-TT-Injector.exe",
-      "sha256": "b2ae983d9cd445c1f32d37520f0069124c19610987e98d5b597399e67f1485d8",
-      "size": 25088,
-      "license": "mit",
-      "repo_url": "https://github.com/DotTabz/TT-Injector",
-      "commit": "3a76c51f5594e3fcb24a5a5e8d62ef4e45896259",
-      "toolset": "v142",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/56/35/syringe.exe",
       "output": "pe/ed36fbcf8b9cf5ae-syringe.exe",
       "sha256": "ed36fbcf8b9cf5ae166075f0a8213be33c840907b69b1b8fbd4134edbed6527d",
@@ -27821,18 +27497,6 @@
       "commit": "16370e9041edc3268ad540e953a34e5847691acc",
       "toolset": "v141",
       "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/56/59/96/ScreenshotUtility.exe",
-      "output": "pe/1b168d9234ad186e-ScreenshotUtility.exe",
-      "sha256": "1b168d9234ad186e570d3bad66d2f35eabc4d839b1d4c96837c5b203de63ed3f",
-      "size": 128000,
-      "license": "mit",
-      "repo_url": "https://github.com/rothor/ScreenshotUtility",
-      "commit": "f483ea627d3e6501a2d6ba474dcd48a9ec549fb2",
-      "toolset": "v140",
-      "optimization": "O1"
     },
     {
       "source": "assemblage-pe",
@@ -28664,18 +28328,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/56/69/12/Injector-x86.exe",
-      "output": "pe/861072c1da8d2ce5-Injector-x86.exe",
-      "sha256": "861072c1da8d2ce5da583e2c710ef0313256b4ca25a7c2aa7edd4f3475a8cfbd",
-      "size": 32256,
-      "license": "mit",
-      "repo_url": "https://github.com/TheCruZ/Simple-Manual-Map-Injector",
-      "commit": "ae4bf482920e8f26ff6fdc99544b27c20b9c5312",
-      "toolset": "v140",
-      "optimization": "O2"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/56/69/63/CPP20_new_features.exe",
       "output": "pe/ca8e48aa4a3c1bee-CPP20_new_features.exe",
       "sha256": "ca8e48aa4a3c1beeafe009cd5d518bce21200ae0d5adf1f3347c348066e3f471",
@@ -28793,18 +28445,6 @@
       "commit": "7d7a85e1dc679db38c0c7cba91ea757454d2213e",
       "toolset": "v140",
       "optimization": "Ox"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/56/14/38/CobaltV3.dll",
-      "output": "pe/5e3882fdb1ca849c-CobaltV3.dll",
-      "sha256": "5e3882fdb1ca849c9b0e34f2dd0c584ab717092f187fb18453c51595a4db1c1b",
-      "size": 547840,
-      "license": "bsd-3-clause",
-      "repo_url": "https://github.com/AlexDev404/CobaltV3",
-      "commit": "ab22dc5f5806c2601d3d8f78fd5ab07ef6078c2d",
-      "toolset": "v142",
-      "optimization": "Od"
     },
     {
       "source": "assemblage-pe",
@@ -29204,18 +28844,6 @@
     },
     {
       "source": "assemblage-pe",
-      "member": "binaries/88/83/62/injector.exe",
-      "output": "pe/50cc3d4d20c7ecaf-injector.exe",
-      "sha256": "50cc3d4d20c7ecafa4bcd099fcb6c2140220dae60a54112a53df0ef1bc697ec7",
-      "size": 135168,
-      "license": "mit",
-      "repo_url": "https://github.com/sprtlw/CSGOSimple-master",
-      "commit": "77bc60426796321366fafdd4ef93ab44f041f611",
-      "toolset": "v143",
-      "optimization": "Od"
-    },
-    {
-      "source": "assemblage-pe",
       "member": "binaries/88/83/09/DungeonGenerator.exe",
       "output": "pe/39222fae83bce94b-DungeonGenerator.exe",
       "sha256": "39222fae83bce94ba12d2d10c754c6d4d90b31b0fe82ae2d55d72da0aee96d92",
@@ -29297,18 +28925,6 @@
       "commit": "864a7cc3a7b48b7e7e9feb869b8d7194646671b3",
       "toolset": "v142",
       "optimization": "O1"
-    },
-    {
-      "source": "assemblage-pe",
-      "member": "binaries/88/76/42/keylogger.exe",
-      "output": "pe/b2fce0ee76f2ea19-keylogger.exe",
-      "sha256": "b2fce0ee76f2ea19f17f5d6a30f86d34edb7fd9894dcfe65136d286881031c61",
-      "size": 156160,
-      "license": "mit",
-      "repo_url": "https://github.com/iAutomator/keylogger_win32",
-      "commit": "ad8425dbd21e845e15c205d273a0cf60573ce272",
-      "toolset": "v140",
-      "optimization": "O2"
     },
     {
       "source": "assemblage-pe",
@@ -48937,6 +48553,232 @@
       "size": 7155752,
       "license": "MIT License",
       "repo_url": "https://github.com/fadidevv/clawdguard"
+    }
+  ],
+  "excluded": [
+    {
+      "sha256": "b364341371455e6608d86c571a3723d72f00413e114873a2775de70cd91fdecb",
+      "output": "pe/b364341371455e66-Injector.exe",
+      "name": "b364341371455e66-Injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "db3361da8bf7473617a79f4669ac05a9834c68628f1743b1dea5295c3a4cec2e",
+      "output": "pe/db3361da8bf74736-hooktest.exe",
+      "name": "db3361da8bf74736-hooktest.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "2016612a5f13f7d176604852c01cea65d0aac8a3bf4ba833b2a24bd1d5c8d14d",
+      "output": "pe/2016612a5f13f7d1-keylogger.exe",
+      "name": "2016612a5f13f7d1-keylogger.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "a1fe9b401c4c9d890ba573c9b626c506b0b41afcd026db0fe6fec26af2241070",
+      "output": "pe/a1fe9b401c4c9d89-crackPowerShell.exe",
+      "name": "a1fe9b401c4c9d89-crackPowerShell.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "c8e38da3499c381ce2ed3ab9647dd318201c68cf1231c3c3639337462a2c4ccb",
+      "output": "pe/c8e38da3499c381c-RedHook2.dll",
+      "name": "c8e38da3499c381c-RedHook2.dll",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "f49765427fff1254eeed9f969d8d10715b6eb455b04f8c553a83edfe9adadb34",
+      "output": "pe/f49765427fff1254-Payload.exe",
+      "name": "f49765427fff1254-Payload.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "9d58da68fcd7343265247ce9df3bfff3619ed58d7a299fd1f615f95a1c5531ef",
+      "output": "pe/9d58da68fcd73432-DllInjector.exe",
+      "name": "9d58da68fcd73432-DllInjector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "d9df7670da8dd8c35b3315f919214b7fea85e1c9e18885b486912ff089963fe4",
+      "output": "pe/d9df7670da8dd8c3-injector.exe",
+      "name": "d9df7670da8dd8c3-injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "9f3f0a3988a49f0a2fca3d21d7ad68fda53fecaf7c7061a16d3a00f5d802ebc3",
+      "output": "pe/9f3f0a3988a49f0a-keyloger-in-cpp.exe",
+      "name": "9f3f0a3988a49f0a-keyloger-in-cpp.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "720fe9ed564e42106a2fe63cbb80172ddacfb6857e1bcb04e39bcbc2c88f6e5f",
+      "output": "pe/720fe9ed564e4210-injector.exe",
+      "name": "720fe9ed564e4210-injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "70717ea87341177647fa577489bb34ceb5f33f1dc05cfdef9f2ce145a2dfb560",
+      "output": "pe/70717ea873411776-VAC-Bypass-Injector.exe",
+      "name": "70717ea873411776-VAC-Bypass-Injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "833ec74f37895bbec3bf9f97ee189f32d6a0afc4c4a14e8646e3edd454a99f64",
+      "output": "pe/833ec74f37895bbe-HookLibrary.dll",
+      "name": "833ec74f37895bbe-HookLibrary.dll",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "eef050efff2bf091b0eb9ca9a11ccda1394688856b32b7260b62a5f63f3e24c4",
+      "output": "pe/eef050efff2bf091-injector.exe",
+      "name": "eef050efff2bf091-injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "d27fd822671c30352fab8fec27a608abe4afae62ba3d75b83ed121c105dedd1c",
+      "output": "pe/d27fd822671c3035-InjectorDll.dll",
+      "name": "d27fd822671c3035-InjectorDll.dll",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "f8225c34927a3187f7e7bcce0cbcef9e18f09986413e5dff6da7e7752c4cd17b",
+      "output": "pe/f8225c34927a3187-InjectDlg.exe",
+      "name": "f8225c34927a3187-InjectDlg.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "0f7a2331d388435f611e019ca56ab02928fbf574ee8085b4fd5d3bd30769c281",
+      "output": "pe/0f7a2331d388435f-KeyLogger.dll",
+      "name": "0f7a2331d388435f-KeyLogger.dll",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "4898c5fa83ddf6a97f5764e948bd749c8961a2076beff1a36271f1fdb319866d",
+      "output": "pe/4898c5fa83ddf6a9-ScreenshotUtility.exe",
+      "name": "4898c5fa83ddf6a9-ScreenshotUtility.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "d9c0451d1590c0e80844ca387db50fe16dc9ae274af4addcb958f6c6fb74bbed",
+      "output": "pe/d9c0451d1590c0e8-GlobalKeyboardHookWithoutDLL.exe",
+      "name": "d9c0451d1590c0e8-GlobalKeyboardHookWithoutDLL.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "a1f3f1c3899fc6ef4f2d20736651d6ac30d3addd48353f393b8ec795a8c6afd9",
+      "output": "pe/a1f3f1c3899fc6ef-Hook_external.exe",
+      "name": "a1f3f1c3899fc6ef-Hook_external.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "a8fdf393639abdfb2d96b1ee0eb98c99a3e56dce1230f606c28eba0753687c77",
+      "output": "pe/a8fdf393639abdfb-Simple-DLL-Injector.exe",
+      "name": "a8fdf393639abdfb-Simple-DLL-Injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "693b2ad5ca4804682086885351e429114cd977d19d0f7d6e6d2850b40f21b86c",
+      "output": "pe/693b2ad5ca480468-Injector.exe",
+      "name": "693b2ad5ca480468-Injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "38bb975dbee6e5cc8d4923ae2573d9e441fe094622d71ee41a5a628edd02d155",
+      "output": "pe/38bb975dbee6e5cc-DllInjector.exe",
+      "name": "38bb975dbee6e5cc-DllInjector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "0e5eee2acbdc52128d262cf43baae5728e8c1a3084c49c7fe204c8b73de921bd",
+      "output": "pe/0e5eee2acbdc5212-Hook_external.exe",
+      "name": "0e5eee2acbdc5212-Hook_external.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "3c9b3bb9e755ec73d062e0618ed72f4e36ba156855f3d2f13af8cebce0db6923",
+      "output": "pe/3c9b3bb9e755ec73-Injector.exe",
+      "name": "3c9b3bb9e755ec73-Injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "9c97561f63d26dbfb9502b1ed07c14cfe03dd741017d8e5c871a24c4b22feff6",
+      "output": "pe/9c97561f63d26dbf-ShellcodeFluctuation.exe",
+      "name": "9c97561f63d26dbf-ShellcodeFluctuation.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "36cd39e05481202728571031405f2c655ddbba0d3323fff4e1223edfa516edb0",
+      "output": "pe/36cd39e054812027-InjectDlg.exe",
+      "name": "36cd39e054812027-InjectDlg.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "b2ae983d9cd445c1f32d37520f0069124c19610987e98d5b597399e67f1485d8",
+      "output": "pe/b2ae983d9cd445c1-TT-Injector.exe",
+      "name": "b2ae983d9cd445c1-TT-Injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "1b168d9234ad186e570d3bad66d2f35eabc4d839b1d4c96837c5b203de63ed3f",
+      "output": "pe/1b168d9234ad186e-ScreenshotUtility.exe",
+      "name": "1b168d9234ad186e-ScreenshotUtility.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "861072c1da8d2ce5da583e2c710ef0313256b4ca25a7c2aa7edd4f3475a8cfbd",
+      "output": "pe/861072c1da8d2ce5-Injector-x86.exe",
+      "name": "861072c1da8d2ce5-Injector-x86.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "5e3882fdb1ca849c9b0e34f2dd0c584ab717092f187fb18453c51595a4db1c1b",
+      "output": "pe/5e3882fdb1ca849c-CobaltV3.dll",
+      "name": "5e3882fdb1ca849c-CobaltV3.dll",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "50cc3d4d20c7ecafa4bcd099fcb6c2140220dae60a54112a53df0ef1bc697ec7",
+      "output": "pe/50cc3d4d20c7ecaf-injector.exe",
+      "name": "50cc3d4d20c7ecaf-injector.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "b2fce0ee76f2ea19f17f5d6a30f86d34edb7fd9894dcfe65136d286881031c61",
+      "output": "pe/b2fce0ee76f2ea19-keylogger.exe",
+      "name": "b2fce0ee76f2ea19-keylogger.exe",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
     }
   ]
 }

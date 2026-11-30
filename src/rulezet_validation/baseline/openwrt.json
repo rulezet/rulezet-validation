@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 1000,
+  "count": 999,
   "selection": "OpenWrt 23.05.5 ELF from the base and packages feeds of arm_arm926ej-s, arm_xscale, arm_fa526, arm_mpcore, arm_cortex-a5_vfpv4, arm_cortex-a7_neon-vfpv4, arm_cortex-a9, arm_cortex-a15_neon-vfpv4; equal share per architecture and feed, source-salted SHA-256 package order, up to 10 files per package; package <=50 MB, file <=20 MB",
   "indexes": [
     {
@@ -11633,14 +11633,6 @@
     },
     {
       "source": "openwrt-arm_cortex-a7_neon-vfpv4-packages",
-      "package": "trojan-go",
-      "member": "usr/bin/trojan-go",
-      "output": "openwrt-arm_cortex-a7_neon-vfpv4-packages/trojan-go/828986b16db5-trojan-go",
-      "sha256": "7b571ae78be441006d63f7478f86c1db256156ad60e1a8d123c7dcf754e6179d",
-      "size": 13242608
-    },
-    {
-      "source": "openwrt-arm_cortex-a7_neon-vfpv4-packages",
       "package": "nginx-ssl-util-nopcre",
       "member": "usr/bin/nginx-util",
       "output": "openwrt-arm_cortex-a7_neon-vfpv4-packages/nginx-ssl-util-nopcre/2cda99f8d105-nginx-util",
@@ -13934,6 +13926,15 @@
       "output": "openwrt-arm_cortex-a15_neon-vfpv4-packages/libcurl-gnutls4/8295e447d027-libcurl-gnutls.so.4",
       "sha256": "99ad8294a213f1442b8b4ab6e9c20e3e2671d44e98ad49780966976ddadc511d",
       "size": 379300
+    }
+  ],
+  "excluded": [
+    {
+      "sha256": "7b571ae78be441006d63f7478f86c1db256156ad60e1a8d123c7dcf754e6179d",
+      "output": "openwrt-arm_cortex-a7_neon-vfpv4-packages/trojan-go/828986b16db5-trojan-go",
+      "name": "828986b16db5-trojan-go",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
     }
   ]
 }

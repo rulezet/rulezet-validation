@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 3000,
+  "count": 2998,
   "selection": "Debian main ELF across arm64, armhf, armel, mipsel, mips64el, ppc64el, s390x, i386, riscv64 from snapshot https://snapshot.debian.org/archive/debian/20261101T000000Z/; equal share per architecture, source-salted SHA-256 package order, up to 10 files per package; package <=50 MB, file <=20 MB",
   "indexes": [
     {
@@ -32806,14 +32806,6 @@
     },
     {
       "source": "debian-bookworm-i386",
-      "package": "trojan",
-      "member": "usr/bin/trojan",
-      "output": "debian-bookworm-i386/trojan/2417f6935e58-trojan",
-      "sha256": "ff79b242a0a12bd5ba0bf46e9bf9a0739fb935ac3633ed2f2ad37c289a398359",
-      "size": 1066892
-    },
-    {
-      "source": "debian-bookworm-i386",
       "package": "bogofilter-tokyocabinet",
       "member": "usr/bin/bogoutil-tokyocabinet",
       "output": "debian-bookworm-i386/bogofilter-tokyocabinet/1e24c265e2f5-bogoutil-tokyocabinet",
@@ -33363,14 +33355,6 @@
       "output": "debian-bookworm-i386/veyon-plugins/61793c4af9ef-textmessage.so",
       "sha256": "0bae44bef6371f6c0faf40079c6b9176c578ee6f310a69ad0b05fac81273ed29",
       "size": 50584
-    },
-    {
-      "source": "debian-bookworm-i386",
-      "package": "veyon-plugins",
-      "member": "usr/lib/i386-linux-gnu/veyon/screenshot.so",
-      "output": "debian-bookworm-i386/veyon-plugins/65773a1ee4e6-screenshot.so",
-      "sha256": "0441d51c0c6292c0ea0c976e0228e15e56ed958050fd5165a4695fc9dfb572b1",
-      "size": 34200
     },
     {
       "source": "debian-bookworm-i386",
@@ -36579,6 +36563,22 @@
       "output": "debian-trixie-riscv64/arptables/e23764dadb4a-arptables-legacy",
       "sha256": "afa0c443ce56e0b34c3cf0026be6f6054f1a25a3ed78162ef2670f96e789059d",
       "size": 58328
+    }
+  ],
+  "excluded": [
+    {
+      "sha256": "ff79b242a0a12bd5ba0bf46e9bf9a0739fb935ac3633ed2f2ad37c289a398359",
+      "output": "debian-bookworm-i386/trojan/2417f6935e58-trojan",
+      "name": "2417f6935e58-trojan",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
+    },
+    {
+      "sha256": "0441d51c0c6292c0ea0c976e0228e15e56ed958050fd5165a4695fc9dfb572b1",
+      "output": "debian-bookworm-i386/veyon-plugins/65773a1ee4e6-screenshot.so",
+      "name": "65773a1ee4e6-screenshot.so",
+      "reason": "offensive-named capability POC; not a clean baseline",
+      "removed": "2026-11-30"
     }
   ]
 }
